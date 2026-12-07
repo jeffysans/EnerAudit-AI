@@ -1,0 +1,84 @@
+# EnerAudit AI
+### AI-Powered IoT Energy Auditing & Anomaly Detection System
+
+**Project Domain:** Electrical & Electronics Engineering | IoT | Artificial Intelligence
+
+## Project Overview
+
+EnerAudit AI is an AI-powered IoT-based electricity monitoring and auditing system designed to detect electricity theft, meter tampering, illegal connections, abnormal energy consumption, and billing discrepancies.
+
+The system integrates multi-point energy monitoring, IoT communication, AI-based anomaly classification, and OCR-powered electricity bill verification into a unified platform for consumers and DISCOM operators.
+
+## Problem Statement
+
+- Electricity theft and illegal connections cause revenue losses.
+- Meter tampering is difficult to identify through conventional monitoring.
+- Smart meters alone cannot pinpoint the location or cause of energy losses.
+- Billing errors and tariff discrepancies affect consumers.
+
+## Proposed Solution
+
+EnerAudit AI provides:
+
+- Multi-point electricity monitoring.
+- Voltage, current, power and energy analysis.
+- Tampering and anomaly detection.
+- AI-based classification of abnormal conditions.
+- OCR-based electricity bill verification.
+- Consumer and DISCOM dashboards.
+- Alerts and theft localization support.
+
+## System Architecture
+
+1. **Hardware Layer:** Voltage, current and tamper detection sensors.
+2. **Edge Processing:** ESP32-based data acquisition and processing.
+3. **IoT Communication:** Wireless data transmission.
+4. **AI Engine:** Abnormality classification and analysis.
+5. **Dashboard:** Consumer monitoring and DISCOM operations.
+6. **Billing Audit:** OCR extraction and tariff verification.
+
+## Key Features
+
+- Real-time energy monitoring.
+- Electricity theft and tampering detection.
+- AI-assisted anomaly classification.
+- Automated electricity bill auditing.
+- Dual-view dashboard.
+- Energy loss analysis.
+- Inspection prioritization.
+
+## Technologies
+
+- ESP32
+- IoT
+- Python
+- Machine Learning
+- OCR
+- Web Dashboard
+- Voltage and Current Sensors
+
+## Team Members
+
+- Jeffy Sansuiya S
+- Alagammal V
+- Gopika M
+
+**Department:** Electrical and Electronics Engineering
+
+**Institution:** KIT – Kalaignarkarunanidhi Institute of Technology, Coimbatore.
+
+## Project Status
+
+Prototype development and system integration.
+
+## Future Scope
+
+- Advanced machine learning models.
+- Large-scale distribution network monitoring.
+- GIS-based theft localization.
+- Cloud-based energy analytics.
+- Mobile application integration.
+
+---
+
+**EnerAudit AI – Intelligent Energy Auditing for a Smarter Power Distribution Network.**
